@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema de Chamados Simples</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Sistema de Chamados</h1>
+    <p class="subtitle">Cadastre e acompanhe chamados de suporte técnico.</p>
+
+    <form id="ticket-form">
+      <label>
+        Título do chamado
+        <input id="title" type="text" placeholder="Ex.: Computador não liga" required>
+      </label>
+
+      <label>
+        Solicitante
+        <input id="requester" type="text" placeholder="Nome de quem pediu ajuda" required>
+      </label>
+
+      <label>
+        Prioridade
+        <select id="priority">
+          <option value="Baixa">Baixa</option>
+          <option value="Média" selected>Média</option>
+          <option value="Alta">Alta</option>
+        </select>
+      </label>
+
+      <button type="submit">Adicionar chamado</button>
+    </form>
+
+    <section>
+      <h2>Chamados cadastrados</h2>
+      <p id="empty-message">Nenhum chamado cadastrado ainda.</p>
+      <ul id="ticket-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
